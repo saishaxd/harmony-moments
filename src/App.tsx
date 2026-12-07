@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Layout from "./components/layout/Layout";
 import Home from "./pages/Home";
 import Experiences from "./pages/Experiences";
@@ -19,28 +19,23 @@ function Placeholder({ title }: { title: string }) {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route element={<Layout />}>
-          <Route path="/" element={<Home />} />
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
 
-          <Route path="/experiences" element={<Experiences />} />
-          <Route path="/experiences/:slug" element={<ExperienceDetails />} />
+        <Route path="/experiences" element={<Experiences />} />
+        <Route path="/experiences/:slug" element={<ExperienceDetails />} />
 
-          <Route path="/occasions" element={<Occasions />} />
+        <Route path="/occasions" element={<Occasions />} />
 
-          <Route path="/occasions/:slug" element={<OccasionDetails />} />
+        <Route path="/occasions/:slug" element={<OccasionDetails />} />
 
-          <Route path="/gallery" element={<Gallery />} />
+        <Route path="/gallery" element={<Gallery />} />
 
-          <Route path="/about" element={<Placeholder title="Our Story" />} />
+        <Route path="/about" element={<Placeholder title="Our Story" />} />
 
-          <Route
-            path="/contact"
-            element={<Placeholder title="Get In Touch" />}
-          />
-        </Route>
-      </Routes>
-    </BrowserRouter>
+        <Route path="/contact" element={<Placeholder title="Get In Touch" />} />
+      </Route>
+    </Routes>
   );
 }
