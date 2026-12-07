@@ -14,6 +14,9 @@ import {
 
 import "./Home.css";
 
+const asset = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
 const experiences = [
   {
     title: "The Intimate",
@@ -21,7 +24,7 @@ const experiences = [
     price: "From $333",
     description:
       "A romantic golden-hour setup for two. Perfect for date nights, anniversaries and unforgettable moments.",
-    image: "/images/experiences/intimate.jpg",
+    image: asset("/images/experiences/intimate.jpg"),
     slug: "the-intimate",
     features: [
       "Styled low table & cushions",
@@ -35,7 +38,7 @@ const experiences = [
     price: "From $444",
     description:
       "An elevated celebration setup for birthdays, gatherings and special occasions with your favourite people.",
-    image: "/images/experiences/celebration.jpg",
+    image: asset("/images/experiences/celebration.jpg"),
     slug: "the-celebration",
     features: [
       "Seating & styling for up to 6",
@@ -49,7 +52,7 @@ const experiences = [
     price: "On enquiry",
     description:
       "Transform your backyard or living space into something beautiful with a completely personalised setup.",
-    image: "/images/experiences/at-home.JPG",
+    image: asset("/images/experiences/at-home.JPG"),
     slug: "at-home-hosting",
     features: [
       "Backyard or indoor styling",
@@ -62,29 +65,29 @@ const experiences = [
 const occasions = [
   {
     title: "Proposals",
-    image: "/images/occasions/proposal.jpg",
+    image: asset("/images/occasions/proposal.jpg"),
   },
   {
     title: "Birthdays",
-    image: "/images/occasions/birthday.jpg",
+    image: asset("/images/occasions/birthday.jpg"),
   },
   {
     title: "Anniversaries",
-    image: "/images/occasions/anniversary.jpg",
+    image: asset("/images/occasions/anniversary.jpg"),
   },
   {
     title: "Baby Showers",
-    image: "/images/occasions/baby-shower.jpg",
+    image: asset("/images/occasions/baby-shower.jpg"),
   },
 ];
 
 const gallery = [
-  "/images/gallery/g1.JPG",
-  "/images/gallery/g2.jpg",
-  "/images/gallery/g3.jpg",
-  "/images/gallery/g4.JPG",
-  "/images/gallery/g5.jpg",
-  "/images/gallery/g6.jpg",
+  asset("/images/gallery/g1.JPG"),
+  asset("/images/gallery/g2.jpg"),
+  asset("/images/gallery/g3.jpg"),
+  asset("/images/gallery/g4.JPG"),
+  asset("/images/gallery/g5.jpg"),
+  asset("/images/gallery/g6.jpg"),
 ];
 
 const testimonials = [
