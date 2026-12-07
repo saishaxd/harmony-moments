@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #F8F5EF;
+  --beige: #E9DFD1;
+  --sage: #87917A;
+  --olive: #454B3B;
+  --rose: #C99D94;
+  --charcoal: #292925;
+  --white: #FFFFFF;
+
+  font-family: 'DM Sans', sans-serif;
+  color: var(--charcoal);
+  background: var(--ivory);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: var(--ivory);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--sage);
+  color: white;
+}
