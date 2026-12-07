@@ -1,5 +1,5 @@
-import ReactDOM from "react-dom/client";
-import { BrowserRouter, Routes, Route, Link } from "react-router";
+// import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router";
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import './index.css'
